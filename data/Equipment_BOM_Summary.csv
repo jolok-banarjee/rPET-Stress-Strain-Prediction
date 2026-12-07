@@ -1,0 +1,26 @@
+Item_No,Subsystem,Component,Quantity,Unit_Cost_BDT,Total_Cost_BDT,Approx_Cost_USD_Dec2026,Vendor,Purchase_Date
+1,Mechanical & Thermal,"Original Creality MK8 brass nozzle (0.4 mm, drilled to 1.75 mm)",4,99,396,3.18,BDTronics,4/12/2024
+2,Mechanical & Thermal,MK8 assembled hotend kit (20 × 20 × 10 mm aluminum heating block),1,580,580,4.66,BDTronics,4/12/2024
+3,Mechanical & Thermal,M8 stainless-steel hex lock nut (1.25 mm pitch),4,25,100,0.8,BDTronics,4/12/2024
+4,Mechanical & Thermal,"12 V, 40 W stainless-steel cartridge heater (6 × 20 mm)",2,180,360,2.89,BDTronics,4/12/2024
+5,Mechanical & Thermal,M3 brass knurled heat-set threaded inserts,8,11,88,0.71,BDTronics,4/12/2024
+6,Mechanical & Thermal,M3 × 15 mm carbon-steel socket head cap screws,8,11,88,0.71,BDTronics,4/12/2024
+7,Mechanical & Thermal,BDTronics shipping and handling (Order #13974382804217),1,165,165,1.33,BDTronics,4/12/2024
+8,Mechanical & Thermal,"REX-C100 digital PID temperature controller (0–400 °C, ±0.5% FS)",1,1200,1200,9.65,City Electric & Elec.,20-11-2024
+9,Mechanical & Thermal,"Solid-state relay (SSR-25DD / SSR-DD60, 3–32 V DC trigger)",1,700,700,5.63,City Electric & Elec.,20-11-2024
+10,Mechanical & Thermal,"12 V DC, 5 A switched-mode power supply (SMPS)",1,1600,1600,12.87,City Electric & Elec.,20-11-2024
+11,Mechanical & Thermal,"IEC320 C14 fused rocker-switch power inlet (10 A, 250 V AC)",1,350,350,2.81,City Electric & Elec.,20-11-2024
+12,Mechanical & Thermal,Mini micro limit switch with roller lever arm (MS-1A-14.5-P),1,120,120,0.96,City Electric & Elec.,20-11-2024
+13,Mechanical & Thermal,"K-type thermocouple sensor probe (1 m, 0–400 °C)",1,250,250,2.01,City Electric & Elec.,20-11-2024
+14,Mechanical & Thermal,2-pin PCB terminal block connector (5.0 mm pitch),1,20,20,0.16,City Electric & Elec.,20-11-2024
+15,Mechanical & Thermal,Single-row male and female pin headers (2.54 mm pitch),2,30,60,0.48,City Electric & Elec.,20-11-2024
+16,Mechanical & Thermal,Precision drill bit set (including 1.7 mm nozzle drilling),10,80,800,6.43,Hazigonj Enterprise,7/16/1905
+17,Mechanical & Thermal,Hardened glass and tile drill bit (including shipping),1,450,450,3.62,Harden / Local,8/12/2024
+18,Mechanical & Thermal,M3 grade 10.9 socket cap screws (including shipping),2,82.5,165,1.33,HobbyrcBD,14-12-2024
+19,Mechanical & Thermal,"Stainless-steel 90° corner brackets, 20 × 20 mm (incl. shipping)",1,240,240,1.93,Modern Hardware,12/12/2024
+20,Mechanical & Thermal,Allen bolts (25 pcs) and countersunk screws (6 pcs),1,280,280,2.25,Asif Screw House,15-01-2025
+21,Mechanical & Thermal,"608ZZ ball bearings (8 × 22 × 7 mm), M8 hex nuts, and fasteners",1,790,790,6.35,Milton Hardware,12/1/2024
+22,Winding Automation,"NEMA 17 stepper motor (17HS4401, 1.8°, 1.5 A, 42 N·cm) + shipping",1,1428,1428,11.48,BDTronics,10/10/2025
+23,Winding Automation,"Arduino Uno R3, A4988 driver + heatsink, 47 µF caps, 10 kΩ pots, jumpers, switches + shipping",1,1551,1551,12.47,RoboticsBD,10/10/2025
+24,Winding Automation,Backup REX-C100 PID temperature controller and K-type thermocouple,1,1193,1193,9.59,Rokomari,10/1/2025
+25,Winding Automation,"Isolated 12 V DC, 0.5 A wall power adapter (Arduino Uno supply)",1,253,253,2.03,Daraz Bangladesh,10/1/2025
